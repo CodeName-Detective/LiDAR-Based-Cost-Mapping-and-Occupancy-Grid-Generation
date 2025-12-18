@@ -1,0 +1,9 @@
+occupancy_grid_node:
+  ros__parameters:
+    point_cloud_path: RobAlog_ros2_ws/scene.pcd # Path to the pcd file
+    elevation_thres_max: 10.0 # 3 for development
+    elevation_thres_min: -0.5
+    nearest_neighbors: 30
+    cost_thres: 0.1 # Normalized cost between 0-1
+    occupancy_topic: occupancy_grid
+    image_size: 600
